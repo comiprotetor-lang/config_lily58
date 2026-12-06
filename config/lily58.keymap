@@ -35,8 +35,8 @@
             bindings = <
 &kp ESC        &kp N1  &kp N2  &kp N3    &kp N4     &kp N5                                                &kp N6     &kp N7           &kp N8         &kp N9   &kp N0         &kp MINUS
 &kp BACKSPACE  &kp Q   &kp W   &kp E     &kp R      &kp T                                                 &kp Y      &kp U            &kp I          &kp O    &kp P          &kp EQUAL
-&mo 1          &kp A   &kp S   &kp D     &kp F      &kp G                                                 &kp H      &kp J            &kp K          &kp L    &kp SEMICOLON  &kp SINGLE_QUOTE
-&mo 2          &kp Z   &kp X   &kp C     &kp V      &kp B            &kp LBKT          &kp RBKT           &kp N      &kp M            &kp COMMA      &kp DOT  &kp SLASH      &kp RSHFT
+&to 1          &kp A   &kp S   &kp D     &kp F      &kp G                                                 &kp H      &kp J            &kp K          &kp L    &kp SEMICOLON  &kp ENTER
+&tog 2         &kp Z   &kp X   &kp C     &kp V      &kp B            &kp LBKT          &kp RBKT           &kp N      &kp M            &kp COMMA      &kp DOT  &kp SLASH      &kp RSHFT
                                &kp LALT  &kp LCTRL  &kp PRINTSCREEN  &kp LEFT_SHIFT    &kp RIGHT_CONTROL  &kp SPACE  &kp RIGHT_SHIFT  &kp RIGHT_ALT
             >;
 
@@ -52,11 +52,11 @@
             //                       |      |      |      |        |  |       |      |       |       |
 
             bindings = <
-&kp F12     &kp F1  &kp F2  &kp F3  &kp F4  &kp F5                          &kp F6       &kp F7     &kp F8     &kp F9     &kp F10   &kp F11
-&kp GRAVE   &kp N1  &kp N2  &kp N3  &kp N4  &kp N5                          &kp N6       &kp N7     &kp N8     &kp N9     &kp N0    &kp MINUS
-&kp TAB     &trans  &trans  &trans  &trans  &trans                          &kp LEFT     &kp DOWN   &kp UP     &kp RIGHT  &trans    &mo 0
-&kp LSHIFT  &trans  &trans  &trans  &trans  &trans  &kp HOME     &trans     &kp KP_PLUS  &kp MINUS  &kp EQUAL  &kp LBKT   &kp RBKT  &kp RIGHT_SHIFT
-                            &trans  &trans  &trans  &kp LCTRL    &kp RCTRL  &trans       &trans     &trans
+&kp F12     &kp F1  &kp F2  &kp F3        &kp F4     &kp F5                                    &kp F6       &kp F7     &kp F8         &kp F9     &kp F10   &kp F11
+&kp GRAVE   &kp N1  &kp N2  &kp N3        &kp N4     &kp N5                                    &kp N6       &kp N7     &kp N8         &kp N9     &kp N0    &kp MINUS
+&kp TAB     &trans  &trans  &trans        &trans     &trans                                    &kp LEFT     &kp DOWN   &kp UP         &kp RIGHT  &trans    &kp ENTER
+&kp LSHIFT  &trans  &trans  &trans        &trans     &trans            &kp HOME     &to 0      &kp KP_PLUS  &kp MINUS  &kp EQUAL      &kp LBKT   &kp RBKT  &kp RIGHT_SHIFT
+                            &kp LEFT_ALT  &kp CARET  &kp SINGLE_QUOTE  &kp LCTRL    &kp RCTRL  &trans       &kp TILDE  &kp RIGHT_ALT
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
@@ -71,11 +71,11 @@
             //                               |      |       |      |       |  |         |      |       |       |
 
             bindings = <
-&trans      &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4                        &trans     &trans    &trans           &trans    &trans    &trans
-&trans      &trans        &trans        &trans        &trans        &trans                              &trans     &trans    &trans           &kp LBKT  &kp RBKT  &kp BSLH
-&kp TILDE   &kp EXCL      &kp AT        &kp HASH      &kp DOLLAR    &kp PRCNT                           &kp CARET  &kp AMPS  &kp KP_MULTIPLY  &kp LPAR  &kp RPAR  &kp UNDER
-&kp LSHIFT  &trans        &trans        &kp LPAR      &kp LBRC      &trans        &kp ASTRK    &kp DEL  &kp RBRC   &kp RPAR  &kp KP_PLUS      &kp LBRC  &kp RBRC  &kp RSHFT
-                                        &trans        &trans        &trans        &trans       &trans   &trans     &trans    &trans
+&trans      &trans    &trans  &trans    &trans      &trans                          &trans     &trans    &trans           &trans    &trans    &trans
+&kp DEL     &trans    &trans  &trans    &trans      &trans                          &trans     &trans    &trans           &kp LBKT  &kp RBKT  &kp BSLH
+&kp TILDE   &kp EXCL  &kp AT  &kp HASH  &kp DOLLAR  &kp PRCNT                       &kp CARET  &kp AMPS  &kp KP_MULTIPLY  &kp LPAR  &kp RPAR  &kp UNDER
+&kp LSHIFT  &trans    &trans  &kp LPAR  &kp LBRC    &trans     &kp ASTRK    &to 0   &kp RBRC   &kp RPAR  &kp KP_PLUS      &kp LBRC  &kp RBRC  &kp RSHFT
+                              &trans    &trans      &trans     &trans       &trans  &trans     &trans    &trans
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
